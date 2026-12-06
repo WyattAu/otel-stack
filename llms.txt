@@ -1,0 +1,14 @@
+# otel-stack
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [otel-stack](https://docs.rs/otel-stack): v?, 
+
+## Docs
+
+- [otel-stack site](https://otel-stack.wyattau.com/)
+- [Source](https://github.com/WyattAu/otel-stack)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
