@@ -1,10 +1,10 @@
 # otel-stack
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> OpenTelemetry integration for Rust: unified tracing, metrics, and OTLP export with version-pinned dependencies. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [otel-stack](https://docs.rs/otel-stack): v?, 
+- [otel-stack](https://docs.rs/otel-stack): v0.3.0, OpenTelemetry integration for Rust: unified tracing, metrics, and OTLP export with version-pinned dependencies
 
 ## Docs
 
